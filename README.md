@@ -81,6 +81,9 @@ partnerships.
 digital platforms - International digital presence - European and Asian
 commercial partnerships
 
+[View Sabert case
+study](https://anacnoronha.github.io/ana-noronha/sabert_case_study.html)
+
 ------------------------------------------------------------------------
 
 ## Core Expertise
