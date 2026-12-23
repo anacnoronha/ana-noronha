@@ -16,9 +16,9 @@ operations, governance and digitaltransformation.
 Audience reached
 
 **350+**\
-Independent brands curated
+Brand participations
 
-**13**\
+**15**\
 Event editions delivered
 
 **132%**\
@@ -35,7 +35,7 @@ Target achievement
 Independent platform dedicated to brand curation and event production,
 connecting creators, partners and audiences across multiple cities.
 
-**Key results** - 60,000+ visitors - 350+ independent brands - 13
+**Key results** - 60,000+ visitors - 350+ brand participations - 15
 curated editions - 11,000+ organic digital followers
 
 **Core work** - End-to-end project management - Operations and strategic
@@ -56,8 +56,8 @@ study](https://anacnoronha.github.io/ana-noronha/mercado_case_study.html)
 the CLDS4G framework and European Social Fund.
 
 **Key results** - €445.5K eligible programme budget - 851 participants -
-132% target execution - 69 labour market integrations - 37 partner
-organisations and public institutions
+132% target execution - 69 labour market integrations - 19 employers
+and social institutions engaged
 
 **Core work** - Programme planning and governance - Operational
 coordination - M&E and KPI monitoring - Technical and financial
