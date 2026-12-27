@@ -55,7 +55,7 @@ study](https://anacnoronha.github.io/ana-noronha/mercado_case_study.html)
 37-month publicly funded social development programme delivered under
 the CLDS4G framework and European Social Fund.
 
-**Key results** - €445.5K eligible programme budget - 851 participants -
+**Key results** - €445.5K eligible programme budget - 851 participations - 644 unique participants -
 132% target execution - 69 labour market integrations - 19 employers
 and social institutions engaged
 
